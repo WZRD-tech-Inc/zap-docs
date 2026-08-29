@@ -46,7 +46,7 @@ The ascii.dev account must have an active trial or paid Box plan before producti
 
 NPM release auth:
 
-- Preferred: configure npm trusted publishing for `@wzrdtech/core`, `@wzrdtech/providers`, and `@wzrdtech/zap` with GitHub owner `gratitude5dee`, repository `Zap`, workflow filename `release.yml`, and allowed action `npm publish`.
+- Preferred: configure npm trusted publishing for `@wzrdtech/core`, `@wzrdtech/providers`, and `@wzrdtech/zap` with GitHub owner `WZRD-tech-Inc`, repository `zap`, workflow filename `release.yml`, and allowed action `npm publish`.
 - Fallback: add a GitHub Actions secret named `NPM_TOKEN` with package creation and publish access to the `@wzrdtech` scope.
 - For npm accounts with 2FA enabled, `NPM_TOKEN` must be a granular token with read/write package access and **Bypass 2FA** enabled; normal login/session tokens authenticate but fail publish with `EOTP`.
 - First publication of new workspace packages, such as `@wzrdtech/core` and `@wzrdtech/providers`, requires either package-level trusted publisher authorization for those package names or an `NPM_TOKEN` that can create packages in the scope and bypass the publish 2FA challenge.
